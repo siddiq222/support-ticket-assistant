@@ -1,0 +1,10 @@
+id,name,email,role
+S-01,Maya Iyer,maya.iyer@helpdesk.example.com,Billing
+S-02,Dev Patel,dev.patel@helpdesk.example.com,Technical
+S-03,Sara Khan,sara.khan@helpdesk.example.com,Account
+S-04,Rohan Mehta,rohan.mehta@helpdesk.example.com,Technical
+S-05,Anita Das,anita.das@helpdesk.example.com,General
+S-06,Liam Brooks,liam.brooks@helpdesk.example.com,Billing
+S-07,Neha Gupta,neha.gupta@helpdesk.example.com,Account
+S-08,Rohan Verma,rohan.verma@helpdesk.example.com,General
+S-09,Carlos Mendes,carlos.mendes@helpdesk.example.com,Technical
